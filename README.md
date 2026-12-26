@@ -31,8 +31,8 @@ Everything happens on your phone. Your photos and videos are never uploaded.
 2. Android asks whether your browser may install apps. Tap **Settings**, switch on **Allow from this source**, and go back.
 3. Tap **Install**, and then **Open**.
 
-Google Play Protect may say that it doesn't know the app, because it doesn't come from Google Play. You can check that you
-have the original: every release shows the SHA-256 checksum of its file.
+Google Play Protect may show "App scan recommended", because the app doesn't come from Google Play. Tap **Scan app** and wait
+a few seconds. You can also check that you have the original: every release shows the SHA-256 checksum of its file.
 
 **Updates:** the app looks for a new version when you open it, twice a day at most, and asks before it installs one.
 
