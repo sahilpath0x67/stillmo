@@ -23,7 +23,8 @@ Android 8 or newer. Free, no ads, no account.
 **With the camera**
 - Moving photos that also catch the moment before you tap, and ordinary videos
 - 12 films, live in the viewfinder: warm film, flash, first digital cameras, a 0.3 megapixel phone, camcorder tape, soft
-  skin, night with red halos, instant print, black and white, home movie, light leaks and fisheye
+  skin, night with red halos, instant print, black and white, home movie, light leaks and a golden, half blurred
+  flashback
 - The date in the picture, as on old cameras. Today's, or that of 1998
 - A photo booth: four pictures with a countdown, on one print, and all four move
 
