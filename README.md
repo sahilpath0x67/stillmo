@@ -11,7 +11,7 @@ Android 8 or newer. Free, no ads, no account.
 
 | | | | |
 |---|---|---|---|
-| ![The camera with a film that makes lights glow red](images/1-films.png) | ![The same photo on nine films](images/2-sheet.png) | ![A photo booth print with four pictures](images/3-booth.png) | ![Slide to the moment in a video](images/4-moment.png) |
+| ![The camera with a film that adds a pink glow](images/1-films.png) | ![The same photo on nine films](images/2-sheet.png) | ![A photo booth print with four pictures](images/3-booth.png) | ![Slide to the moment in a video](images/4-moment.png) |
 
 ## What it does
 
@@ -22,9 +22,9 @@ Android 8 or newer. Free, no ads, no account.
 
 **With the camera**
 - Moving photos that also catch the moment before you tap, and ordinary videos
-- 12 films, live in the viewfinder: warm film, flash, first digital cameras, a 0.3 megapixel phone, camcorder tape, soft
-  skin, night with red halos, instant print, black and white, home movie, light leaks and a golden, half blurred
-  flashback
+- 15 films, live in the viewfinder: warm film, flash, first digital cameras, a 0.3 megapixel phone, camcorder tape, soft
+  skin, night with red halos, instant print, black and white, home movie, light leaks, a golden, half blurred
+  flashback, and pink, red and violet light on the face
 - The date in the picture, as on old cameras. Today's, or that of 1998
 - A photo booth: four pictures with a countdown, on one print, and all four move
 
